@@ -1,17 +1,15 @@
 {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "channel": "stable",
   "notes": [
-    "隐藏阅读窗支持立即隐藏、快速（250 毫秒）、适中（400 毫秒，默认）和缓慢（600 毫秒），可在“阅读设置 → 窗口行为 → 隐藏动画”中选择并自动保存。",
-    "恢复显示始终立即出现，渐隐途中再次触发也会马上恢复；动画结束后完整隐藏窗口，框选取色、返回书架、切书和退出会立即结束动画。",
-    "替换阅读的调整线、遮挡背景和正文使用同一范围，框选后准确覆盖所选区域，修复整屏选区被窗口尺寸限制截小的问题。",
-    "小字号替换正文收齐原文段首空格、全角空格与制表符的显示留白，保留手动首行缩进、原文件和阅读位置。",
-    "调整预览与正式阅读保持相同的正文起点和排版，改善不同字号、DPI 及小选区下的边界对齐。"
+    "修复松开 Ctrl、Alt、Shift 或 Win 后，单按鼠标中键仍可能被误判为组合键，导致无法隐藏或恢复阅读窗的问题。",
+    "改善界面繁忙时的快捷键响应。电脑从睡眠中唤醒或检测到快捷键监听中断时，浮墨会自动尝试恢复监听。",
+    "已有快捷键和隐藏动画设置继续生效。阅读窗渐隐时再按一次中键，即可立即恢复原来的阅读位置。"
   ],
-  "release_url": "https://github.com/k0ngss/floating-ink-releases/releases/tag/v0.1.8",
-  "installer_url": "https://github.com/k0ngss/floating-ink-releases/releases/download/v0.1.8/FloatingInk-Setup-0.1.8.exe",
-  "installer_sha256": "d88119fb46607600d047453407ce608aca6e570840d25cc1aca4eb3610c945b2",
-  "installer_size": 446059,
-  "url": "https://github.com/k0ngss/floating-ink-releases/releases/download/v0.1.8/FloatingInk-Setup-0.1.8.exe",
-  "sha256": "d88119fb46607600d047453407ce608aca6e570840d25cc1aca4eb3610c945b2"
+  "release_url": "https://github.com/k0ngss/floating-ink-releases/releases/tag/v0.1.9",
+  "installer_url": "https://github.com/k0ngss/floating-ink-releases/releases/download/v0.1.9/FloatingInk-Setup-0.1.9.exe",
+  "installer_sha256": "9e458602367556700ba96709436e1dff00ed847a3c666d302bb20ac187e4d15b",
+  "installer_size": 525098,
+  "url": "https://github.com/k0ngss/floating-ink-releases/releases/download/v0.1.9/FloatingInk-Setup-0.1.9.exe",
+  "sha256": "9e458602367556700ba96709436e1dff00ed847a3c666d302bb20ac187e4d15b"
 }
