@@ -1,15 +1,17 @@
 {
-  "version": "0.1.9",
+  "version": "0.1.10",
   "channel": "stable",
   "notes": [
-    "修复松开 Ctrl、Alt、Shift 或 Win 后，单按鼠标中键仍可能被误判为组合键，导致无法隐藏或恢复阅读窗的问题。",
-    "改善界面繁忙时的快捷键响应。电脑从睡眠中唤醒或检测到快捷键监听中断时，浮墨会自动尝试恢复监听。",
-    "已有快捷键和隐藏动画设置继续生效。阅读窗渐隐时再按一次中键，即可立即恢复原来的阅读位置。"
+    "书架新增山水书影、当前阅读标记和进度条。批量导入后会定位到符合当前筛选条件的第一本新书。",
+    "按 Ctrl+F 搜索书名和分类，空格分开多个关键词。可按 TXT 或 EPUB 筛选，按最近导入或书名中的数字顺序排序。大书架连续搜索更快。",
+    "按方向键选书，Enter 打开，F2 管理，滚轮翻页。改名后书目换了位置，键盘焦点也会跟过去。",
+    "阅读设置可实时预览字体、字号和间距。切换样张底色只影响预览，替换阅读可预览已选背景色。",
+    "修复部分编辑操作意外写回进度的问题。书籍信息保存失败时保留草稿，移出失败时保留原书和阅读会话。"
   ],
-  "release_url": "https://github.com/k0ngss/floating-ink-releases/releases/tag/v0.1.9",
-  "installer_url": "https://github.com/k0ngss/floating-ink-releases/releases/download/v0.1.9/FloatingInk-Setup-0.1.9.exe",
-  "installer_sha256": "9e458602367556700ba96709436e1dff00ed847a3c666d302bb20ac187e4d15b",
-  "installer_size": 525098,
-  "url": "https://github.com/k0ngss/floating-ink-releases/releases/download/v0.1.9/FloatingInk-Setup-0.1.9.exe",
-  "sha256": "9e458602367556700ba96709436e1dff00ed847a3c666d302bb20ac187e4d15b"
+  "release_url": "https://github.com/k0ngss/floating-ink-releases/releases/tag/v0.1.10",
+  "installer_url": "https://github.com/k0ngss/floating-ink-releases/releases/download/v0.1.10/FloatingInk-Setup-0.1.10.exe",
+  "installer_sha256": "065db925cd71acaa40eec31cb327846da6541064bf4bc1367024917e1b4e4a69",
+  "installer_size": 461981,
+  "url": "https://github.com/k0ngss/floating-ink-releases/releases/download/v0.1.10/FloatingInk-Setup-0.1.10.exe",
+  "sha256": "065db925cd71acaa40eec31cb327846da6541064bf4bc1367024917e1b4e4a69"
 }
